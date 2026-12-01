@@ -2,3 +2,4 @@ sales.csv
 daily_by_sku.csv
 __pycache__
 .venv
+tz/
